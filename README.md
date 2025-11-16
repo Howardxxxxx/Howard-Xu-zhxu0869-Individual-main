@@ -187,6 +187,4 @@ Mozilla Developer Network. (n.d.). *Document.createElement()*. Retrieved Novembe
 
 Mozilla Developer Network. (n.d.). *JavaScript functions*. Retrieved November 2025, from https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions  
 
-Museum of Modern Art. (n.d.). *Piet Mondrian – Broadway Boogie Woogie*. Retrieved November 2025, from https://www.moma.org/collection/works/78682
-
 Mondrian, P. (1942–1943). *Broadway Boogie Woogie* [Oil on canvas]. The Museum of Modern Art, New York, NY. https://www.moma.org/collection/works/78682
